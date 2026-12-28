@@ -3,7 +3,7 @@
 from checker import display
 
 
-RETURNS = "Customers can return physical products within 7 days."
+RETURNS = "Customers can return physical products within 30 days."
 REFUNDS = "Refunds are processed within 7 business days."
 SHIPPING = "Orders over 500 rupees qualify for free shipping."
 DIGITAL = "Digital products are not eligible for returns."
@@ -11,7 +11,7 @@ POLICY = " ".join((RETURNS, REFUNDS, SHIPPING, DIGITAL))
 
 FULLY_SUPPORTED = (
     "Refunds are processed within 7 business days. "
-    "Customers can return physical products within 7 days."
+    "Customers can return physical products within 30 days."
 )
 INVENTED = "Customers can return physical products within 60 days."
 HALF_RIGHT = (
